@@ -1,0 +1,808 @@
+/* Kasir Custom Styles - Modern & Professional */
+
+:root {
+    /* Light Theme - Putih sebagai Primary Background */
+    --primary-bg: #ffffff;
+    --secondary-bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --card-hover: #f1f3f5;
+    
+    /* Biru sebagai Tombol */
+    --primary: #2563eb;
+    --primary-light: #3b82f6;
+    --primary-dark: #1d4ed8;
+    --primary-hover: #1e40af;
+    
+    /* Hitam sebagai Tulisan */
+    --text-primary: #000000;
+    --text-secondary: #1f2937;
+    --text-muted: #6b7280;
+    
+    /* Warna Memanjakan Mata */
+    --success: #10b981;
+    --success-light: #34d399;
+    --success-dark: #059669;
+    --danger: #ef4444;
+    --danger-light: #f87171;
+    --danger-dark: #dc2626;
+    
+    /* Accent Colors */
+    --accent-green: #10b981;
+    --accent-red: #ef4444;
+    --accent-yellow: #f59e0b;
+    --accent-purple: #8b5cf6;
+    
+    /* Neutral Colors */
+    --white: #ffffff;
+    --gray-light: #f3f4f6;
+    --gray: #9ca3af;
+    --border-color: #e5e7eb;
+    
+    /* Status Colors */
+    --warning: #f59e0b;
+    --info: #3b82f6;
+}
+
+.kasir-container {
+    min-height: auto;
+    padding: 1.5rem;
+    overflow: visible !important;
+    background: var(--primary-bg);
+}
+
+/* Typography Improvements */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary) !important;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.text-gold {
+    color: var(--primary) !important;
+    font-weight: 700;
+}
+
+/* Success/Green Accent */
+.text-success, .text-green {
+    color: var(--success) !important;
+}
+
+/* Danger/Red Accent */
+.text-danger, .text-red {
+    color: var(--danger) !important;
+}
+
+p, span, div {
+    color: var(--text-secondary) !important;
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+body {
+    background: var(--primary-bg) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Menu Grid - Diperbesar agar foto lebih jelas */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 2rem 1rem;
+    width: 100%;
+    overflow: visible !important;
+    box-sizing: border-box;
+    height: auto !important;
+    min-height: auto !important;
+    max-height: none !important;
+}
+
+.menu-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: visible !important;
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+.menu-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.2), 0 4px 8px rgba(0, 0, 0, 0.1);
+    background: var(--card-bg);
+    z-index: 10;
+}
+
+.menu-card img {
+    width: 100% !important;
+    height: 280px !important;
+    min-height: 280px !important;
+    max-height: 280px !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    border-radius: 12px !important;
+    margin-bottom: 1rem !important;
+    border: 3px solid var(--border-color) !important;
+    display: block !important;
+    background: var(--gray-light) !important;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+    filter: brightness(1.05) contrast(1.1) saturate(1.05) !important;
+    transform: scale(1) !important;
+}
+
+.menu-card:hover img {
+    transform: scale(1.05) !important;
+    border-color: var(--primary) !important;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3) !important;
+    filter: brightness(1.1) contrast(1.15) saturate(1.1) !important;
+}
+
+.menu-image-placeholder {
+    width: 100% !important;
+    height: 280px !important;
+    min-height: 280px !important;
+    max-height: 280px !important;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(16, 185, 129, 0.1) 100%) !important;
+    border-radius: 12px !important;
+    margin-bottom: 1rem !important;
+    border: 3px solid var(--border-color) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 0.75rem;
+    border: 2px solid rgba(212, 175, 55, 0.2);
+}
+
+.menu-card h6 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary) !important;
+    margin: 0.75rem 0 0.5rem 0;
+    min-height: 2.5rem;
+}
+
+.menu-card .text-gold {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--primary) !important;
+}
+
+/* Cart Styles */
+.cart-item {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s;
+}
+
+.cart-item:hover {
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+.cart-item h6 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--text-primary) !important;
+    margin-bottom: 0.5rem;
+}
+
+.cart-item p {
+    font-size: 1rem;
+    color: var(--text-secondary) !important;
+    margin-bottom: 0.5rem;
+}
+
+.cart-summary {
+    background: var(--card-bg);
+    border: 3px solid var(--primary);
+    border-radius: 16px;
+    padding: 2rem;
+    position: sticky;
+    top: 20px;
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.15);
+}
+
+.cart-summary h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary) !important;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.cart-summary h5 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary) !important;
+}
+
+/* Order Summary Card */
+.order-summary-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Status Badge */
+.status-badge {
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.badge-waiting {
+    background: var(--accent-yellow);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+}
+
+.badge-cooking {
+    background: var(--danger);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+}
+
+.badge-ready {
+    background: var(--success);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+}
+
+.badge-served {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+}
+
+.badge-new {
+    background: var(--text-muted);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(107, 114, 128, 0.3);
+}
+
+.badge-billing {
+    background: var(--accent-purple);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+}
+
+.badge-done {
+    background: var(--success);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+}
+
+/* Pesanan Card */
+.pesanan-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pesanan-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.15);
+    transform: translateY(-4px);
+    background: var(--card-bg);
+}
+
+.pesanan-card h5 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-primary) !important;
+}
+
+.pesanan-card p {
+    font-size: 1.05rem;
+    color: var(--text-secondary) !important;
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+}
+
+.pesanan-card strong {
+    color: var(--text-primary) !important;
+    font-weight: 600;
+}
+
+.pesanan-card .text-gold {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary) !important;
+}
+
+/* Modal */
+.modal-content {
+    background: var(--card-bg);
+    color: var(--text-primary);
+    border: 3px solid var(--primary);
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    border-bottom: 2px solid var(--border-color);
+    padding: 1.5rem;
+    background: var(--secondary-bg);
+}
+
+.modal-header .modal-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary) !important;
+}
+
+.modal-body {
+    padding: 2rem;
+    color: var(--text-secondary) !important;
+}
+
+.modal-footer {
+    border-top: 2px solid var(--border-color);
+    padding: 1.5rem;
+    background: var(--secondary-bg);
+}
+
+/* Form Elements */
+.form-label {
+    color: var(--text-primary) !important;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.form-control, .form-select {
+    background-color: var(--white) !important;
+    border: 2px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: var(--white) !important;
+    border-color: var(--primary) !important;
+    color: var(--text-primary) !important;
+    box-shadow: 0 0 0 0.3rem rgba(37, 99, 235, 0.15) !important;
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: var(--text-muted) !important;
+    opacity: 0.7;
+}
+
+.input-group-text {
+    background-color: var(--secondary-bg) !important;
+    border: 2px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.btn-gold {
+    background: var(--primary);
+    color: var(--white) !important;
+    border: none;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.btn-gold:hover {
+    background: var(--primary-dark);
+    color: var(--white) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+}
+
+.btn-outline-gold {
+    border: 2px solid var(--primary);
+    color: var(--primary) !important;
+    background: transparent;
+    font-weight: 600;
+}
+
+.btn-outline-gold:hover {
+    background: var(--primary);
+    color: var(--white) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Cards */
+.card {
+    background: var(--card-bg) !important;
+    border: 2px solid var(--border-color) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+    overflow: visible !important;
+}
+
+/* Kecuali untuk menu selection card, body-nya bisa scroll */
+.card.menu-selection-card {
+    overflow: visible !important;
+}
+
+.card-header {
+    background: var(--primary) !important;
+    color: var(--white) !important;
+    font-weight: 700 !important;
+    font-size: 1.2rem !important;
+    padding: 1.25rem 1.5rem !important;
+    border-bottom: 3px solid var(--primary-dark) !important;
+    letter-spacing: 0.5px;
+}
+
+.card-body {
+    padding: 1.5rem !important;
+    color: var(--text-secondary) !important;
+}
+
+/* Menu Selection Card - Tanpa scroll, semua menu ditampilkan */
+.card.menu-selection-card {
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: visible !important;
+    min-height: auto !important;
+    height: auto !important;
+    max-height: none !important;
+}
+
+.card.menu-selection-card .card-body {
+    overflow: visible !important;
+    overflow-y: visible !important;
+    overflow-x: visible !important;
+    padding: 2rem 1.5rem !important;
+    position: relative;
+    min-height: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    flex: none !important;
+}
+
+.card.menu-selection-card .card-body > * {
+    overflow: visible !important;
+}
+
+/* Pastikan menu-grid tidak terpotong dan tidak ada scroll */
+.card.menu-selection-card .menu-grid {
+    overflow: visible !important;
+    padding-top: 1rem !important;
+    padding-bottom: 2rem !important;
+    min-height: auto !important;
+    height: auto !important;
+}
+
+/* Scrollbar dihapus karena tidak ingin scroll */
+
+.card-body h3 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-primary) !important;
+    margin-bottom: 0.5rem;
+}
+
+.card-body p {
+    font-size: 1.1rem;
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+}
+
+/* Meja Card */
+.meja-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 3px solid transparent;
+    border-radius: 15px;
+    background: var(--card-bg);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.meja-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.2);
+}
+
+.meja-card .card-body {
+    padding: 0.75rem !important;
+    text-align: center;
+}
+
+.meja-card i {
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem !important;
+}
+
+.meja-card h5 {
+    font-size: 1.1rem !important;
+    font-weight: 700;
+    color: var(--text-primary) !important;
+    margin: 0.5rem 0 !important;
+}
+
+.meja-card p {
+    font-size: 0.8rem !important;
+    color: var(--text-secondary) !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.meja-available {
+    border-color: #28a745 !important;
+    background: rgba(40, 167, 69, 0.1);
+}
+
+.meja-occupied {
+    border-color: #dc3545 !important;
+    background: rgba(220, 53, 69, 0.1);
+    opacity: 0.7;
+}
+
+.meja-reserved {
+    border-color: #ffc107 !important;
+    background: rgba(255, 193, 7, 0.1);
+}
+
+.meja-cleaning {
+    border-color: #17a2b8 !important;
+    background: rgba(23, 162, 184, 0.1);
+}
+
+.meja-card.selected {
+    border-color: var(--gold) !important;
+    background: rgba(212, 175, 55, 0.2);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+}
+
+/* Badge untuk meja */
+.badge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-available {
+    background: var(--success);
+    color: #fff;
+}
+
+.badge-occupied {
+    background: var(--danger);
+    color: #fff;
+}
+
+.badge-reserved {
+    background: var(--accent-yellow);
+    color: #000;
+}
+
+.badge-cleaning {
+    background: var(--info);
+    color: #fff;
+}
+
+/* Alert */
+.alert {
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border: 2px solid;
+}
+
+.alert-info {
+    background-color: rgba(23, 162, 184, 0.15) !important;
+    border-color: #17a2b8 !important;
+    color: #17a2b8 !important;
+}
+
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.15) !important;
+    border-color: #28a745 !important;
+    color: #28a745 !important;
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.15) !important;
+    border-color: #dc3545 !important;
+    color: #dc3545 !important;
+}
+
+.alert-warning {
+    background-color: rgba(255, 193, 7, 0.15) !important;
+    border-color: #ffc107 !important;
+    color: #ffc107 !important;
+}
+
+/* Table */
+.table-dark {
+    background-color: var(--card-bg) !important;
+    color: var(--text-secondary) !important;
+    width: 100% !important;
+}
+
+.table-dark th {
+    border-color: var(--gold) !important;
+    color: var(--gold) !important;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 1rem;
+    background: rgba(212, 175, 55, 0.1);
+    white-space: nowrap;
+}
+
+.table-dark td {
+    border-color: rgba(212, 175, 55, 0.2) !important;
+    color: var(--text-secondary) !important;
+    padding: 1rem;
+    font-size: 1rem;
+    vertical-align: middle;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.table-dark tbody tr:hover {
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+}
+
+.table-responsive table {
+    width: 100%;
+    min-width: 800px;
+}
+
+/* Statistics Cards */
+.card .card-body.text-center h3 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--gold) !important;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 8px rgba(212, 175, 55, 0.3);
+}
+
+.card .card-body.text-center p {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--text-secondary) !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Search Input */
+#menu-search {
+    font-size: 1.1rem;
+    padding: 1rem;
+}
+
+#menu-kategori {
+    font-size: 1.1rem;
+    padding: 1rem;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: var(--text-muted);
+}
+
+.empty-state i {
+    font-size: 5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    opacity: 0.5;
+}
+
+.empty-state h3 {
+    font-size: 1.5rem;
+    color: var(--text-secondary) !important;
+    margin-bottom: 1rem;
+}
+
+.empty-state p {
+    font-size: 1.1rem;
+    color: var(--text-muted) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--primary-black);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gold);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gold-dark);
+}
+
+/* Print Styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .kasir-container {
+        padding: 1rem;
+    }
+    
+    .menu-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 1rem;
+    }
+    
+    .cart-summary {
+        position: relative;
+        top: 0;
+        margin-top: 2rem;
+    }
+}

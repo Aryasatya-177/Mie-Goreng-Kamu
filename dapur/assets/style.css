@@ -1,0 +1,530 @@
+/* Dapur Custom Styles - Modern & Professional */
+
+:root {
+    /* Light Theme - Putih sebagai Primary Background */
+    --primary-bg: #ffffff;
+    --secondary-bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --card-hover: #f1f3f5;
+    
+    /* Biru sebagai Tombol */
+    --primary: #2563eb;
+    --primary-light: #3b82f6;
+    --primary-dark: #1d4ed8;
+    --primary-hover: #1e40af;
+    
+    /* Hitam sebagai Tulisan */
+    --text-primary: #000000;
+    --text-secondary: #1f2937;
+    --text-muted: #6b7280;
+    
+    /* Warna Memanjakan Mata */
+    --success: #10b981;
+    --success-light: #34d399;
+    --success-dark: #059669;
+    --danger: #ef4444;
+    --danger-light: #f87171;
+    --danger-dark: #dc2626;
+    
+    /* Accent Colors */
+    --accent-green: #10b981;
+    --accent-red: #ef4444;
+    --accent-yellow: #f59e0b;
+    --accent-purple: #8b5cf6;
+    
+    /* Neutral Colors */
+    --white: #ffffff;
+    --gray-light: #f3f4f6;
+    --gray: #9ca3af;
+    --border-color: #e5e7eb;
+    
+    /* Status Colors */
+    --warning: #f59e0b;
+    --info: #3b82f6;
+}
+
+.dapur-container {
+    min-height: calc(100vh - 100px);
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    padding: 2rem 1rem;
+}
+
+.kds-display {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 2rem;
+    padding: 1rem 0;
+}
+
+.order-card {
+    background: var(--card-bg);
+    border: 3px solid;
+    border-radius: 20px;
+    padding: 2rem;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.order-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.order-card.waiting {
+    border-color: var(--accent-yellow);
+    box-shadow: 0 4px 20px rgba(245, 158, 11, 0.25), 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-card.waiting::before {
+    background: var(--accent-yellow);
+}
+
+.order-card.cooking {
+    border-color: var(--danger);
+    box-shadow: 0 4px 20px rgba(239, 68, 68, 0.25), 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-card.cooking::before {
+    background: var(--danger);
+}
+
+.order-card.ready {
+    border-color: var(--success);
+    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.25), 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-card.ready::before {
+    background: var(--success);
+}
+
+.order-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.25), 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.order-header {
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, transparent 100%);
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.order-number {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.order-number::before {
+    content: '📋';
+    font-size: 1.5rem;
+}
+
+.order-time {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.item-list {
+    margin-top: 1rem;
+}
+
+.item-card {
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--card-bg) 100%);
+    border: 2px solid var(--border-color);
+    border-radius: 14px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.item-card:hover {
+    border-color: var(--primary);
+    background: var(--card-bg);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.15);
+    transform: translateX(5px);
+}
+
+.item-name {
+    font-weight: 700;
+    color: var(--text-primary);
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.item-name::before {
+    content: '🍽️';
+    font-size: 1.1rem;
+}
+
+.item-qty {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+    display: inline-block;
+    background: rgba(37, 99, 235, 0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+.item-note {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-style: italic;
+    margin-top: 0.75rem;
+    padding: 0.75rem;
+    background: rgba(245, 158, 11, 0.1);
+    border-left: 3px solid var(--accent-yellow);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.item-status-badge {
+    padding: 0.5rem 1.25rem;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-top: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-tabs {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-bottom: 2.5rem;
+    border: 2px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+.status-tab {
+    padding: 1rem 2rem;
+    border: 2px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-weight: 600;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    min-width: 140px;
+    justify-content: center;
+}
+
+.status-tab.active {
+    background: var(--primary);
+    color: var(--white);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+    transform: translateY(-2px);
+}
+
+.status-tab:hover:not(.active) {
+    background: rgba(37, 99, 235, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.badge-count {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    margin-left: 0.5rem;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.status-tab.active .badge-count {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.btn-action {
+    flex: 1;
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-start {
+    background: linear-gradient(135deg, var(--danger) 0%, var(--danger-dark) 100%);
+    color: white;
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+    font-weight: 700;
+}
+
+.btn-start:hover {
+    background: linear-gradient(135deg, var(--danger-dark) 0%, var(--danger) 100%);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(239, 68, 68, 0.5);
+}
+
+.btn-ready {
+    background: linear-gradient(135deg, var(--success) 0%, var(--success-dark) 100%);
+    color: white;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+    font-weight: 700;
+}
+
+.btn-ready:hover {
+    background: linear-gradient(135deg, var(--success-dark) 0%, var(--success) 100%);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.5);
+}
+
+.pulse-animation {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.7;
+        transform: scale(1.05);
+    }
+}
+
+/* Badge Status untuk Item */
+.item-status-badge.badge-waiting {
+    background: var(--accent-yellow);
+    color: #000;
+}
+
+.item-status-badge.badge-cooking {
+    background: var(--danger);
+    color: #fff;
+}
+
+.item-status-badge.badge-ready {
+    background: var(--success);
+    color: #fff;
+}
+
+.item-status-badge.badge-served {
+    background: var(--primary);
+    color: #fff;
+}
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+    margin-bottom: 2rem;
+}
+
+.page-header h2 {
+    color: #ffffff !important;
+}
+
+.page-header p {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 5rem 2rem;
+    color: var(--text-muted);
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--card-bg) 100%);
+    border-radius: 20px;
+    border: 2px dashed var(--border-color);
+    margin: 2rem 0;
+}
+
+.empty-state i {
+    font-size: 5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary);
+    opacity: 0.6;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.empty-state h3 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+}
+
+.empty-state p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.stats-card {
+    background: var(--card-bg);
+    border: 3px solid var(--border-color);
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.stats-card.stats-waiting::before {
+    background: var(--accent-yellow);
+}
+
+.stats-card.stats-cooking::before {
+    background: var(--danger);
+}
+
+.stats-card.stats-ready::before {
+    background: var(--success);
+}
+
+.stats-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+    border-color: var(--primary);
+}
+
+.stats-card.stats-waiting:hover {
+    border-color: var(--accent-yellow);
+    box-shadow: 0 12px 32px rgba(245, 158, 11, 0.25);
+}
+
+.stats-card.stats-cooking:hover {
+    border-color: var(--danger);
+    box-shadow: 0 12px 32px rgba(239, 68, 68, 0.25);
+}
+
+.stats-card.stats-ready:hover {
+    border-color: var(--success);
+    box-shadow: 0 12px 32px rgba(16, 185, 129, 0.25);
+}
+
+.stats-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+}
+
+.stats-card.stats-waiting .stats-icon {
+    color: var(--accent-yellow);
+}
+
+.stats-card.stats-cooking .stats-icon {
+    color: var(--danger);
+}
+
+.stats-card.stats-ready .stats-icon {
+    color: var(--success);
+}
+
+.stats-card:hover .stats-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.stats-number {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.stats-card.stats-waiting .stats-number {
+    color: var(--accent-yellow);
+}
+
+.stats-card.stats-cooking .stats-number {
+    color: var(--danger);
+}
+
+.stats-card.stats-ready .stats-number {
+    color: var(--success);
+}
+
+.stats-card:hover .stats-number {
+    transform: scale(1.1);
+}
+
+.stats-label {
+    color: var(--text-secondary);
+    margin-top: 0.5rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
